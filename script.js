@@ -1,4 +1,4 @@
-Document.getElementById('contactForm').addEventListener('submit', async function(e) {
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
     e.preventDefault();
 
     const name = e.target[0].value;
