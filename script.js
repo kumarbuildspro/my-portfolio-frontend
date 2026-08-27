@@ -1,4 +1,4 @@
-document.getElementById('contactForm').addEventListener('submit', async function(e) {
+Document.getElementById('contactForm').addEventListener('submit', async function(e) {
     e.preventDefault();
 
     const name = e.target[0].value;
@@ -6,7 +6,7 @@ document.getElementById('contactForm').addEventListener('submit', async function
     const message = e.target[2].value;
 
     try {
-        const response = await fetch('https://my-portfolio-backend.onrender.com/api/contact', {
+        const response = await fetch('https://my-portfolio-backend-czct.onrender.com/api/contact', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
